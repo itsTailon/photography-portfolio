@@ -1,0 +1,133 @@
+/* set core/root HTML CSS */
+:root {
+    --text-color: #1a1c20;
+    --link-color: #4a76ee;
+    --background-color: #eeeff1;
+}
+
+/* applied to all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CSS for html elements alone */
+html {
+    scroll-behavior: smooth;
+}
+
+/* for HTML body */
+body {
+    font-family: 'Merriweather', sans-serif;
+    background-color: var(--background-color);
+}
+
+/* CSS applied to <a> element */
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 0 50px;
+    height: 80px;
+}
+
+/* CSS for left-side navigation elements */
+nav .left a {
+    color: var(--text-color);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* CSS for right-side navigation elements */
+nav .right a {
+    color: var(--text-color);
+    margin: 0 10px;
+}
+
+/* CSS for the final element on the right-side nav */
+nav .right a:last-child{
+    color: var(--background-color);
+    background-color: var(--text-color);
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/* CSS for nav bar text */
+nav .right a span {
+    margin-left: 5px;
+}
+
+/* SECTION 1: Hero */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    margin: 50px 0;
+    margin-bottom: 100px;
+    gap: 40px;
+}
+/* CSS for the hero section's text */
+.hero-section .text {
+    flex: 5;
+}
+/* CSS for the hero section's h2 */
+.hero-section .text h2{
+    font-size: 45px;
+}
+/* CSS for headshot class */
+.hero-section .headshot {
+    flex: 2;
+    display: flex;
+    justify-content: right;
+}
+/* CSS for headshot image file */
+.hero-section .headshot img {
+    width: 350px;
+    border-radius: 50%
+}
+
+/* for slim-enough pages (to avoid badly-fit hero) */
+@media (max-width: 850px) {
+    /* SECTION 1: Hero */
+    .hero-section .text h2{
+        font-size: 35px;
+    }
+}
+@media (max-width: 740px) {
+    /* SECTION 1: Hero */
+    .hero-section {
+        flex-direction: column-reverse;
+    }
+    /* for headshot image */
+    .hero-section .headshot img{
+        width: 300px;
+    }
+}
+
+/* for mobile devices (updating CSS to fit smaller screen size) */
+@media (max-width: 600px) {
+    /* NAVBAR */
+    nav {
+        padding: 0 20px;
+    }
+    nav .right a {
+        font-size: 22px;
+    }
+    nav .right a:last-child {
+        color: var(--text-color);
+        background-color: transparent;
+        padding: 0;
+    }
+    nav .right a span {
+        display: none;
+    }
+}
