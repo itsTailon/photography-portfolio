@@ -21,6 +21,8 @@ html {
 body {
     font-family: 'Merriweather', sans-serif;
     background-color: var(--background-color);
+    max-width: 1400px;
+    margin: 0 auto;
 }
 
 /* CSS applied to <a> element */
@@ -92,7 +94,58 @@ nav .right a span {
 /* CSS for headshot image file */
 .hero-section .headshot img {
     width: 350px;
-    border-radius: 50%
+    border-radius: 50%;
+}
+
+/* SECTION 3: CONTACT */
+.contact-section {
+    padding: 0 50px;
+    margin-bottom: 100px;
+}
+/* CSS for h2 element */
+.contact-section h2 {
+    font-size: 35px;
+}
+/* CSS for "group" elements */
+.contact-section .group {
+    display: flex;
+    gap: 50px;
+}
+/* group text CSS */
+.contact-section .group .text {
+    flex: 3;
+    margin-top: 20px;
+}
+/* group form CSS */
+.contact-section .group form {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+/* CSS for form input and textarea */
+.contact-section .group form input, .contact-section .group form textarea {
+    font-family: 'Merriweather', sans-serif;
+    border: 2px solid var(--link-color);
+    background-color: transparent;
+    padding: 10px;
+    margin-bottom: 15px;
+    outline: none;
+    resize: none;
+}
+/* form button CSS */
+ .contact-section .group form button {
+     font-size: 16px;
+     font-family: 'Merriweather', sans-serif;
+     color: #fff;
+     background-color: var(--link-color);
+     border: none;
+     height: 50px;
+     cursor: pointer;
+     transition: .1s;
+ }
+ /* hovered-over form button CSS */
+.contact-section .group form button:hover {
+    filter: brightness(.9);
 }
 
 /* for slim-enough pages (to avoid badly-fit hero) */
@@ -110,6 +163,10 @@ nav .right a span {
     /* for headshot image */
     .hero-section .headshot img{
         width: 300px;
+    }
+    /* contact section, group CSS */
+    .contact-section .group {
+        flex-direction: column;
     }
 }
 
@@ -129,5 +186,11 @@ nav .right a span {
     }
     nav .right a span {
         display: none;
+    }
+    /* h2 CSS to update heading size for mobile/slimmer size */
+    font-size: 30px;
+    /* SECTION 3: Contact */
+    .contact-section {
+        padding: 0 20px;
     }
 }

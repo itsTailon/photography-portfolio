@@ -62,6 +62,33 @@
     <!-- SECTION 2: GALLERY -->
     <section id="gallery"> </section>
     <!-- SECTION 3: CONTACT -->
-    <section id="contact"> </section>
+    <section id="contact" class="contact-section">
+        <h2>Contact</h2>
+        <div class="group">
+            <!-- contact page's text element -->
+            <div class="text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean vel lobortis purus. Suspendisse at sodales eros.
+                Donec porttitor, nunc vitae dapibus sagittis, lacus mauris sollicitudin justo, et pharetra urna sem nec nisl.
+                Etiam sit amet hendrerit elit. Quisque nec rutrum lectus. Sed rutrum libero et commodo sodales. Nam dictum lectus purus,
+                a porttitor diam pretium quis. Nulla vestibulum nulla turpis, id interdum neque tincidunt sed. Donec et sapien interdum,
+                molestie odio id, faucibus ex. Nam urna elit, aliquet nec nisi in, lacinia facilisis felis. Donec felis sapien,
+                lacinia sed augue finibus, euismod ullamcorper nibh. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos
+            </div>
+            <!-- contact form HTML -->
+            <form id="contact-form" action="send_email.php" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" cols="30" rows="10" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </div>
+    </section>
 </body>
 </html>
